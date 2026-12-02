@@ -18,7 +18,7 @@ Full-stack developer crafting web experiences across the MERN stack — React, N
 
 ## 🌟 Featured Project — MeshVista
 
-[![MeshVista — Landing Page](https://github-readme-stats.vercel.app/api/pin/?username=Naga-Rajendra-Dronadula&repo=LandingMeshVista&theme=tokyonight&hide_border=true)](https://github.com/Naga-Rajendra-Dronadula/LandingMeshVista)
+[![MeshVista — Landing Page](https://img.shields.io/badge/MeshVista_Landing_Page-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Naga-Rajendra-Dronadula/LandingMeshVista)
 
 **MeshVista** is an AI-powered 3D model marketplace that converts 2D images into downloadable 3D model assets. Built with React, Node.js, Express and GCP, with 3D generation powered by Microsoft Trellis.2.
 
@@ -67,8 +67,8 @@ Full-stack developer crafting web experiences across the MERN stack — React, N
 
 <div align="center">
 
-![Naga's GitHub stats](https://github-readme-stats.vercel.app/api?username=nagarajendradronadula&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nagarajendradronadula&layout=compact&theme=tokyonight&hide_border=true)
+![Naga's GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nagarajendradronadula&theme=tokyonight)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nagarajendradronadula&theme=tokyonight)
 
 </div>
 
