@@ -60,14 +60,10 @@ Frontend debugging and UI optimisation work in React.js and CSS.
 Built an AI-powered B2B cold-email platform (TypeScript, React, PostgreSQL, Claude API) that manages lead targeting, AI-written copy, deliverability and billing end to end.
 
 - Built a multi-tenant SaaS that runs B2B outbound email end to end. It builds a profile of the customer's ideal buyer, picks matching leads, uses AI to write a personal email for each person, sends them, and sorts the replies.
-- Designed a pnpm monorepo with 21 shared packages and three services: a public client API, an internal admin API and background workers. The two APIs run as separate processes with separate token secrets, so staff endpoints can never be exposed to the internet by mistake.
 - Made the send path a single PostgreSQL transaction. It claims the message, runs every check (suppression list, region, spam-trap risk, daily mailbox limit, credits, kill switch), hands the email to SMTP, and records the send and the charge together. A message can't be billed without being sent, or sent twice.
 - Automated how sending domains are managed: buying, aging, DNS setup (SPF, DKIM, DMARC, MX) through the Cloudflare API, mailboxes on a Stalwart mail server over JMAP, reputation tracking, and automatic pausing when bounce or complaint rates rise.
 - Added Claude-based AI that reads a customer's website, writes personal email copy, sorts replies and drafts answers, with cost tracking and spend limits.
-- Built the lead pipeline for a 5.1M-contact database, with deduplication, email verification through a self-hosted Reacher server, and a record of where each lead came from.
-- Set up prepaid credit billing with Stripe, including auto-recharge and spend limits.
 - Built the infrastructure with Ansible and Caddy on Hetzner. Nightly scripts check blocklists, DNS and which IP mail actually leaves from, and alert only on new problems.
-- Built two React (Vite + Tailwind) apps, one for customers and one for staff, plus a Next.js app for bulk email verification. Tests are written in Vitest.
 
 ## 🔭 What I'm working on
 
