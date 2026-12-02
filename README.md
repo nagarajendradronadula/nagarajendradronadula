@@ -16,6 +16,16 @@ Full-stack developer crafting web experiences across the MERN stack — React, N
 
 ---
 
+## 🌟 Featured Project — MeshVista
+
+[![MeshVista — Landing Page](https://github-readme-stats.vercel.app/api/pin/?username=Naga-Rajendra-Dronadula&repo=LandingMeshVista&theme=tokyonight&hide_border=true)](https://github.com/Naga-Rajendra-Dronadula/LandingMeshVista)
+
+**MeshVista** is an AI-powered 3D model marketplace that converts 2D images into downloadable 3D model assets. Built with React, Node.js, Express and GCP, with 3D generation powered by Microsoft Trellis.2.
+
+- 🖼️ 2D image → 3D model generation
+- 🛒 Marketplace for downloadable 3D assets
+- ⚡ React + Node.js/Express backend on GCP
+
 ## 🔭 What I'm working on
 
 - **Intelina** — an AI-powered voice agent built with NVIDIA PersonaPlex on GCP, with RAG, MCP tool orchestration and Twilio telephony. I also built the Python (FastAPI) webhook mediating real-time bidirectional audio between Twilio and PersonaPlex.
