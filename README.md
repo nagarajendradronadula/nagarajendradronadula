@@ -1,8 +1,20 @@
-# Hi, I'm Naga Rajendra Dronadula 👋
+<div align="center">
 
-**Junior Software Developer @ BREWCODE Technologies, Hyderabad** (since July 2025)
+# Hi there, I'm Naga Rajendra Dronadula 👋
 
-Full-stack developer working across the MERN stack — React, Next.js, Node.js, TypeScript, MongoDB — plus React Native, Python, PostgreSQL, WebRTC and cloud (AWS, GCP).
+### Junior Software Developer @ BREWCODE Technologies, Hyderabad
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=Full-Stack+Developer;MERN+Stack+%E2%80%A2+React+%E2%80%A2+Node.js;AI+Voice+Agents+%E2%80%A2+WebRTC)](https://git.io/typing-svg)
+
+Full-stack developer crafting web experiences across the MERN stack — React, Next.js, Node.js, TypeScript, MongoDB — plus React Native, Python, PostgreSQL, WebRTC and cloud (AWS, GCP).
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nagarajendradronadula)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://dnr-portfolio.vercel.app)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nagarajendra432@gmail.com)
+
+</div>
+
+---
 
 ## 🔭 What I'm working on
 
@@ -12,23 +24,58 @@ Full-stack developer working across the MERN stack — React, Next.js, Node.js, 
 
 ## 💼 Projects
 
-- **HuskerTennis** — tennis club management platform · React · Node.js · Express · MongoDB · Nodemailer
-- **MeshVista** — AI-powered 3D model marketplace converting 2D images into downloadable 3D assets · React · Node.js · Express · GCP · Microsoft Trellis.2 — landing page: https://github.com/Naga-Rajendra-Dronadula/LandingMeshVista
-- **Bikes and Bids** — React.js / CSS frontend debugging and UI optimisation
+| Project | What it is | Stack |
+|---|---|---|
+| **HuskerTennis** | Tennis club management platform | React · Node.js · Express · MongoDB · Nodemailer |
+| **MeshVista** | AI-powered 3D model marketplace turning 2D images into downloadable 3D assets | React · Node.js · Express · GCP · Microsoft Trellis.2 |
+| **Bikes and Bids** | React.js / CSS frontend debugging and UI optimisation | React · CSS |
+
+> MeshVista landing page: https://github.com/Naga-Rajendra-Dronadula/LandingMeshVista
 
 ## 🛠️ Tech Stack
 
-`React` `Next.js` `Node.js` `TypeScript` `MongoDB` `React Native` `Expo` `Python` `FastAPI` `Flask` `PostgreSQL` `WebRTC` `AWS` `GCP` `n8n` `Cloudinary` `Git` `Agile / Scrum`
+### Frontend
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### Backend & Data
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### Cloud & Tools
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+![Naga's GitHub stats](https://github-readme-stats.vercel.app/api?username=nagarajendradronadula&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nagarajendradronadula&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
 
 ## 🎓 Education & Certifications
 
-- B.Tech, Computer Science & Engineering (2020–2024), DRKIST, Hyderabad
-- Full Stack Web Developer Certification — Apna College
-- Java Fundamentals Mastery — Scaler Academy · HackerRank Certified in Java (Basic)
-- 150-day LeetCode DSA challenge — 130+ problems solved
+- 🎓 B.Tech, Computer Science & Engineering (2020–2024), DRKIST, Hyderabad
+- 📜 Full Stack Web Developer Certification — Apna College
+- 📜 Java Fundamentals Mastery — Scaler Academy · HackerRank Certified in Java (Basic)
+- 💻 150-day LeetCode DSA challenge — 130+ problems solved
 
 ## 📫 Connect with me
 
-- Portfolio: https://dnr-portfolio.vercel.app
-- LinkedIn: https://www.linkedin.com/in/nagarajendradronadula
-- Email: nagarajendra432@gmail.com
+- 🌐 Portfolio: https://dnr-portfolio.vercel.app
+- 💼 LinkedIn: https://www.linkedin.com/in/nagarajendradronadula
+- ✉️ Email: nagarajendra432@gmail.com
