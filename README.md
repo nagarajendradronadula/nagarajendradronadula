@@ -24,9 +24,11 @@ Full-stack developer crafting web experiences across the MERN stack — React, N
 
 **MeshVista** is an AI-powered 3D model marketplace that converts 2D images into downloadable 3D model assets. Built with React, Node.js, Express and GCP, with 3D generation powered by Microsoft Trellis.2.
 
-- 🖼️ 2D image → 3D model generation
-- 🛒 Marketplace for downloadable 3D assets
-- ⚡ React + Node.js/Express backend on GCP
+- Built the complete frontend and backend of an AI-powered marketplace, integrating Microsoft's Trellis.2 model (deployed on GCP) to convert user-uploaded 2D images into downloadable 3D model assets.
+- Developed user authentication, personalised dashboards, and profile management — giving creators a centralised hub to manage their generated models and marketplace listings.
+- Implemented an interactive in-browser 3D model preview and marketplace search and filter functionality, enabling buyers to discover listings by category, price, and model type.
+- Engineered a mandatory subscription gate, creator pricing controls, and a payment processing system enforcing a 30% platform commission on all marketplace transactions.
+- Managed the full GCP deployment of the Trellis.2 model, handling cloud configuration, resource provisioning, and API integration between the hosted model and the Node.js backend.
 
 ### HuskerTennis — Tennis Club Management Platform
 
@@ -34,11 +36,22 @@ Full-stack developer crafting web experiences across the MERN stack — React, N
 
 A tennis club management platform with player profiles, authentication, a dynamic leaderboard and automated match-schedule reminder emails. Built with React, Node.js, Express, MongoDB and Nodemailer.
 
+- Built a complete player profile and user account system with secure registration, authentication, and profile management using Node.js and MongoDB.
+- Developed a dynamic leaderboard and rankings feature, querying and aggregating player match data from MongoDB to render live standings on the React.js frontend.
+- Engineered an automated match schedule reminder email system (Nodemailer), triggering personalised notifications to all registered players ahead of scheduled matches.
+- Designed RESTful APIs with Express.js middleware covering request validation, error handling, and data persistence — deployed successfully to the client production environment.
+- Delivered responsive React.js frontend components including player dashboards and leaderboard views, meeting all client design specifications across device sizes.
+
 ### Bikes and Bids — Frontend Debugging & UI Optimisation
 
 ![Bikes and Bids](https://img.shields.io/badge/Bikes_and_Bids-EA580C?style=for-the-badge)
 
 Frontend debugging and UI optimisation work in React.js and CSS.
+
+- Diagnosed and resolved UI layout, styling inconsistencies, and component behaviour bugs across multiple React pages, restoring visual consistency and correct application flow throughout the platform.
+- Refactored React component architecture for improved readability, reusability, and separation of concerns — reducing technical debt and making the codebase easier to extend.
+- Implemented consistent design updates across pages, improving overall UX coherence and aligning the interface with product expectations.
+- Conducted thorough end-to-end UI flow testing across key user journeys, verifying all fixes and ensuring a smooth, consistent experience across all screen sizes.
 
 ### ProEmail AutoGTM — AI-Powered Cold Outreach Platform
 
