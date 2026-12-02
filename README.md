@@ -16,7 +16,9 @@ Full-stack developer crafting web experiences across the MERN stack — React, N
 
 ---
 
-## 🌟 Featured Project — MeshVista
+## 🌟 Featured Projects
+
+### MeshVista — AI-Powered 3D Model Marketplace
 
 [![MeshVista — Landing Page](https://img.shields.io/badge/MeshVista_Landing_Page-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Naga-Rajendra-Dronadula/LandingMeshVista)
 
@@ -25,6 +27,18 @@ Full-stack developer crafting web experiences across the MERN stack — React, N
 - 🖼️ 2D image → 3D model generation
 - 🛒 Marketplace for downloadable 3D assets
 - ⚡ React + Node.js/Express backend on GCP
+
+### HuskerTennis — Tennis Club Management Platform
+
+![HuskerTennis](https://img.shields.io/badge/HuskerTennis-16A34A?style=for-the-badge)
+
+A tennis club management platform with player profiles, authentication, a dynamic leaderboard and automated match-schedule reminder emails. Built with React, Node.js, Express, MongoDB and Nodemailer.
+
+### Bikes and Bids — Frontend Debugging & UI Optimisation
+
+![Bikes and Bids](https://img.shields.io/badge/Bikes_and_Bids-EA580C?style=for-the-badge)
+
+Frontend debugging and UI optimisation work in React.js and CSS.
 
 ## 🔭 What I'm working on
 
