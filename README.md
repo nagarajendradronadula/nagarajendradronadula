@@ -57,12 +57,12 @@ Frontend debugging and UI optimisation work in React.js and CSS.
 
 ![ProEmail AutoGTM](https://img.shields.io/badge/ProEmail_AutoGTM-2563EB?style=for-the-badge)
 
-Built an AI-powered B2B cold-email platform (TypeScript, React, PostgreSQL, Claude API) that manages lead targeting, AI-written copy, deliverability and billing end to end.
+Built an AI-powered B2B cold-email platform (TypeScript, React, PostgreSQL) that manages lead targeting, AI-written copy, deliverability and billing end to end.
 
 - Built a multi-tenant SaaS that runs B2B outbound email end to end. It builds a profile of the customer's ideal buyer, picks matching leads, uses AI to write a personal email for each person, sends them, and sorts the replies.
 - Made the send path a single PostgreSQL transaction. It claims the message, runs every check (suppression list, region, spam-trap risk, daily mailbox limit, credits, kill switch), hands the email to SMTP, and records the send and the charge together. A message can't be billed without being sent, or sent twice.
 - Automated how sending domains are managed: buying, aging, DNS setup (SPF, DKIM, DMARC, MX) through the Cloudflare API, mailboxes on a Stalwart mail server over JMAP, reputation tracking, and automatic pausing when bounce or complaint rates rise.
-- Added Claude-based AI that reads a customer's website, writes personal email copy, sorts replies and drafts answers, with cost tracking and spend limits.
+- Added AI that reads a customer's website, writes personal email copy, sorts replies and drafts answers, with cost tracking and spend limits.
 - Built the infrastructure with Ansible and Caddy on Hetzner. Nightly scripts check blocklists, DNS and which IP mail actually leaves from, and alert only on new problems.
 
 ## 🔭 What I'm working on
@@ -77,7 +77,7 @@ Built an AI-powered B2B cold-email platform (TypeScript, React, PostgreSQL, Clau
 | **HuskerTennis** | Tennis club management platform | React · Node.js · Express · MongoDB · Nodemailer |
 | **MeshVista** | AI-powered 3D model marketplace turning 2D images into downloadable 3D assets | React · Node.js · Express · GCP · Microsoft Trellis.2 |
 | **Bikes and Bids** | React.js / CSS frontend debugging and UI optimisation | React · CSS |
-| **ProEmail AutoGTM** | AI-powered B2B cold-email platform | TypeScript · Node.js · React · PostgreSQL · Claude API |
+| **ProEmail AutoGTM** | AI-powered B2B cold-email platform | TypeScript · Node.js · React · PostgreSQL |
 
 > MeshVista landing page: https://github.com/Naga-Rajendra-Dronadula/LandingMeshVista
 
