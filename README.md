@@ -4,9 +4,9 @@
 
 ### Junior Software Developer @ BREWCODE Technologies, Hyderabad
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=Full-Stack+Developer;MERN+Stack+%E2%80%A2+React+%E2%80%A2+Node.js;AI+Voice+Agents+%E2%80%A2+WebRTC)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=Full-Stack+Developer;MERN+Stack+%E2%80%A2+React+%E2%80%A2+Node.js;AI+Voice+Agents+%E2%80%A2+Cloud)](https://git.io/typing-svg)
 
-Full-stack developer crafting web experiences across the MERN stack — React, Next.js, Node.js, TypeScript, MongoDB — plus React Native, Python, PostgreSQL, WebRTC and cloud (AWS, GCP).
+Full-stack developer crafting web experiences across the MERN stack — React, Next.js, Node.js, TypeScript, MongoDB — plus React Native, Python, PostgreSQL and cloud (AWS, GCP).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nagarajendradronadula)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://dnr-portfolio.vercel.app)
@@ -19,7 +19,6 @@ Full-stack developer crafting web experiences across the MERN stack — React, N
 ## 🔭 What I'm working on
 
 - **Intelina** — an AI-powered voice agent built with NVIDIA PersonaPlex on GCP, with RAG, MCP tool orchestration and Twilio telephony. I also built the Python (FastAPI) webhook mediating real-time bidirectional audio between Twilio and PersonaPlex.
-- **Real-time video calling** — contributed to an internal WebRTC product with STUN servers.
 - **HuskerTennis** — tennis club management platform (React, Node.js, Express, MongoDB) with player profiles, authentication, a dynamic leaderboard and automated match-schedule reminder emails.
 
 ## 💼 Projects
@@ -53,7 +52,6 @@ Full-stack developer crafting web experiences across the MERN stack — React, N
 ### Cloud & Tools
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
