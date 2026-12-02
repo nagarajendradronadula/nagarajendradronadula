@@ -40,6 +40,17 @@ A tennis club management platform with player profiles, authentication, a dynami
 
 Frontend debugging and UI optimisation work in React.js and CSS.
 
+### ProEmail AutoGTM — AI-Powered Cold Outreach Platform
+
+![ProEmail AutoGTM](https://img.shields.io/badge/ProEmail_AutoGTM-2563EB?style=for-the-badge)
+
+An AI-powered B2B cold-email platform (TypeScript, React, PostgreSQL, Claude API) that manages lead targeting, AI-written copy, deliverability and billing end to end — built solo.
+
+- 📧 Multi-tenant SaaS running B2B outbound email end to end
+- 🤖 Claude-based AI writes personalised copy and triages replies
+- 🛡️ Single-transaction send path — never billed without sending, never sent twice
+- ⚡ pnpm monorepo with 21 shared packages and three services
+
 ## 🔭 What I'm working on
 
 - **Intelina** — an AI-powered voice agent built with NVIDIA PersonaPlex on GCP, with RAG, MCP tool orchestration and Twilio telephony. I also built the Python (FastAPI) webhook mediating real-time bidirectional audio between Twilio and PersonaPlex.
@@ -52,6 +63,7 @@ Frontend debugging and UI optimisation work in React.js and CSS.
 | **HuskerTennis** | Tennis club management platform | React · Node.js · Express · MongoDB · Nodemailer |
 | **MeshVista** | AI-powered 3D model marketplace turning 2D images into downloadable 3D assets | React · Node.js · Express · GCP · Microsoft Trellis.2 |
 | **Bikes and Bids** | React.js / CSS frontend debugging and UI optimisation | React · CSS |
+| **ProEmail AutoGTM** | AI-powered B2B cold-email platform | TypeScript · Node.js · React · PostgreSQL · Claude API |
 
 > MeshVista landing page: https://github.com/Naga-Rajendra-Dronadula/LandingMeshVista
 
